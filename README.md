@@ -23,3 +23,4 @@ A roommate shared-fridge inventory management prototype.
 npm install
 npm run dev
 ```
+Project submission branch for Kalvium PR.
